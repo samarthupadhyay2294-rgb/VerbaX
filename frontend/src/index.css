@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens — single source of truth (Tailwind v4 native).
+ * Palette and character derived from reference.webp:
+ * navy sidebar, lavender page, white cards, electric blue primary,
+ * purple gradient accents, cyan highlights, green engine status.
+ */
+@theme {
+  /* Brand palette */
+  --color-navy: #0a1430;
+  --color-navy-soft: #13244f;
+  --color-lavender: #edf1fb;
+  --color-electric: #2563eb;
+  --color-electric-soft: #3b82f6;
+  --color-violet: #7c3aed;
+  --color-cyan-accent: #06b6d4;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+
+  /* Semantic surfaces */
+  --color-background: #edf1fb;
+  --color-foreground: #0f172a;
+  --color-card: #ffffff;
+  --color-card-foreground: #0f172a;
+  --color-primary: #2563eb;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #eef2ff;
+  --color-secondary-foreground: #4338ca;
+  --color-muted: #f1f5f9;
+  --color-muted-foreground: #64748b;
+  --color-accent: #eef2ff;
+  --color-accent-foreground: #1e40af;
+  --color-destructive: #dc2626;
+  --color-border: #e2e8f0;
+  --color-input: #e2e8f0;
+  --color-ring: #2563eb;
+
+  /* Type */
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+
+  /* Radii & elevation */
+  --radius-card: 1rem;
+  --radius-pill: 9999px;
+  --shadow-card: 0 1px 2px rgb(15 23 42 / 0.05), 0 8px 24px -8px rgb(15 23 42 / 0.08);
+  --shadow-pop: 0 4px 12px rgb(15 23 42 / 0.08), 0 16px 32px -12px rgb(15 23 42 / 0.12);
+}
+
+/* Blue → purple brand gradient (primary action, hero accents) */
+@utility gradient-brand {
+  background-image: linear-gradient(
+    135deg,
+    var(--color-electric) 0%,
+    var(--color-violet) 100%
+  );
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

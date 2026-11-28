@@ -1,0 +1,13 @@
+C:\Users\Samarth upadhyay\Translation-Engine\venv\Lib\site-packages\requests\__init__.py:109: RequestsDependencyWarning: urllib3 (2.8.0) or chardet (7.7.0)/charset_normalizer (3.5.3) doesn't match a supported version!
+  warnings.warn(
+INFO:argostranslate.utils:('paragraphs:', ['Hello, how are you?'])
+INFO:argostranslate.utils:('apply_packaged_translation', 'Hello, how are you?')
+INFO:argostranslate.utils:('Splitting sentences using SBD Model: (en) MiniSBDSentencizer',)
+INFO:argostranslate.utils:('sentences', ['Hello, how are you?'])
+INFO:argostranslate.utils:('tokenized', [['\u2581Hello', ',', '\u2581how', '\u2581are', '\u2581you', '?']])
+INFO:argostranslate.utils:('translated_batches', [TranslationResult(hypotheses=[['\u2581\u0928\u092e\u0938\u094d\u0915\u093e\u0930', ',', '\u2581\u0906\u092a', '\u2581\u0915\u0948\u0938\u0947', '\u2581\u0939\u0948\u0902', '?']], scores=[-3.131150960922241], attention=[], logits=[])])
+INFO:argostranslate.utils:('value_hypotheses:', [('\u0928\u092e\u0938\u094d\u0915\u093e\u0930, \u0906\u092a \u0915\u0948\u0938\u0947 \u0939\u0948\u0902?', -3.131150960922241)])
+INFO:argostranslate.utils:('translated_paragraphs:', [[('\u0928\u092e\u0938\u094d\u0915\u093e\u0930, \u0906\u092a \u0915\u0948\u0938\u0947 \u0939\u0948\u0902?', -3.131150960922241)]])
+INFO:argostranslate.utils:('hypotheses_to_return:', [('\u0928\u092e\u0938\u094d\u0915\u093e\u0930, \u0906\u092a \u0915\u0948\u0938\u0947 \u0939\u0948\u0902?', -3.131150960922241)])
+C:\Users\Samarth upadhyay\Translation-Engine\venv\Lib\site-packages\requests\__init__.py:109: RequestsDependencyWarning: urllib3 (2.8.0) or chardet (7.7.0)/charset_normalizer (3.5.3) doesn't match a supported version!
+  warnings.warn(

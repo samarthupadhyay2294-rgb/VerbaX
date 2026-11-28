@@ -1,0 +1,1 @@
+﻿{"success":true,"data":{"translatedText":"à¤¨à¤®à¤¸à¥à¤à¤¾à¤°, à¤à¤ª à¤à¥à¤¸à¥ à¤¹à¥à¤?","source":"en","target":"hi","original_text":"Hello, how are you?","translated_text":"à¤¨à¤®à¤¸à¥à¤à¤¾à¤°, à¤à¤ª à¤à¥à¤¸à¥ à¤¹à¥à¤?","source_language":"en","target_language":"hi","success":true},"error":null}

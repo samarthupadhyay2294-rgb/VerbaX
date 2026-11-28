@@ -1,0 +1,8 @@
+Translate en->hi: नमस्ते, दुनिया
+Translate hi->en: English
+Empty error: EmptyTextError
+Long text error: TranslationError
+Unicode test: To make a tumblr
+Multiline test: एक पंक्ति
+लाइन दो
+लाइन तीन

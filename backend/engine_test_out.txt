@@ -1,0 +1,4 @@
+Translate en->hi: नमस्ते, दुनिया
+Translate hi->en: English
+Empty error: EmptyTextError: Text to translate is empty.
+Engine healthy: True
