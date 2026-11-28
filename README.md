@@ -1,4 +1,4 @@
-# Language Translation Tool
+#VerbaX
 
 A privacy-first, offline-capable neural machine translation application built with a **React 19 + TypeScript** frontend, a **FastAPI** backend, and a locally hosted **LibreTranslate (Argos Translate)** translation engine.
 
